@@ -25,16 +25,59 @@
     <!-- Document title -->
     <title>Example project basic checkout</title>
     <!-- Additional scripts -->
-    <link rel="stylesheet" href="./styles.css" />
-    <script src="./app.js"></script>
+    <!-- <link rel="stylesheet" href="./styles.css" /> -->
+    <!-- <script src="./app.js"></script> -->
   </head>
   <body>
     <!--Headings, paragraphs, images, etc. go inside here-->
-    <header>Here's an example of a project that meets the requirements</header>
+    <header>Here's an example of a project for a checkout</header>
     <main>
       <h1>Checkout</h1>
-      <section></section>
-      <section></section>
+      <section>
+        <h2>Your Cart</h2>
+        <figure>
+          <img
+            src="https://cdn.freecodecamp.org/curriculum/labs/cube.jpg"
+            alt="A rubic cube"
+          />
+          <figcaption>Rubic cube</figcaption>
+          <p>Price: 12,92</p>
+        </figure>
+      </section>
+      <section>
+        <h2>Payment Information</h2>
+        <form>
+          <label for="card-name"
+            >Cardholder Name<span aria-hidden="true">*</span></label
+          >
+          <input
+            id="card-name"
+            type="text"
+            name="card-name"
+            aria-describedby="Input field to fill in the name of the cardholder"
+            tabindex="0"
+            value=""
+            required
+          />
+          <br />
+          <label for="card-number"
+            >Cart Number<span aria-hidden="true">*</span></label
+          >
+          <input
+            id="card-number"
+            type="text"
+            name="card-number"
+            size="16"
+            aria-describedby="card-number-help"
+            tabindex="1"
+            value=""
+            required
+          />
+          <p id="card-number-help">
+            Please enter your 16-digit card number without spaces or dashes.
+          </p>
+        </form>
+      </section>
     </main>
     <footer>copyright Revention</footer>
   </body>
